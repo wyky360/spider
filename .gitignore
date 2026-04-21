@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local request capture
+request.har
+request_config.json
+
+# Generated outputs
+questions.json
+questions_chaoxing.txt
